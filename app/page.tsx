@@ -63,7 +63,7 @@ export default function Home() {
           <SectionHeader
             eyebrow="Projects"
             title="Useful things I’m building."
-            description="The goal is to show practical, workflow-based projects instead of generic clone apps."
+            description="These are some of the projects I've been working on, showcasing my skills and interests."
           />
 
           <div className="grid gap-6 md:grid-cols-3">
@@ -86,7 +86,7 @@ export default function Home() {
           <SectionHeader
             eyebrow="Experience"
             title="Leadership, support, and coordination."
-            description="This section can show that you have people-facing experience, documentation skills, and project coordination instincts."
+            description="I’ve held leadership roles in student organizations, provided support for technical teams, and coordinated projects with multiple stakeholders."
           />
 
           <div className="grid gap-5 md:grid-cols-3">
@@ -107,8 +107,8 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <SectionHeader
             eyebrow="Courses"
-            title="Coursework that supports the story."
-            description="Keep this section clean. You do not need to list every class, only the ones that support your technical direction."
+            title="Coursework"
+            description=""
           />
 
           <div className="desk-card rounded-3xl p-6">
@@ -132,7 +132,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="Contact"
               title="Let’s connect."
-              description="This can eventually become a contact form, but for now we’ll keep it simple and professional."
+              description=""
             />
 
             <div className="grid gap-4 md:grid-cols-2">
